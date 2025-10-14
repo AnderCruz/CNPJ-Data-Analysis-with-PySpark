@@ -19,7 +19,7 @@ The project focuses on:
 * Learning about **Spark DataFrames** and **Big Data file formats**
 
 
-## 🗃️ About the Dataset
+## About the Dataset
 
 * **Source**: [Receita Federal do Brasil - CNPJ](https://dados.gov.br/dados/conjuntos-dados/cadastro-nacional-da-pessoa-juridica---cnpj)
 * **Original Format**: Partitioned `.CSV` and `.DBF` files
@@ -32,7 +32,7 @@ The project focuses on:
 > 🔎 Note: The full dataset is partitioned by type and region. In this project, we simulate similar partitioning strategies using Spark.
 
 
-## 🎯 Objectives
+## Objectives
 
 * ✅ Learn how to use **Python with Apache Spark**
 * ✅ Explore the **Spark DataFrame API**
@@ -42,7 +42,7 @@ The project focuses on:
 
 
 
-## ⚙️ Technologies and Tools
+## Technologies and Tools
 
 * Python 3.9+
 * Apache Spark (via PySpark)
@@ -52,7 +52,7 @@ The project focuses on:
 * Google Colab or local Spark setup
 
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 📦 cnpj-bigdata-spark
@@ -69,7 +69,7 @@ The project focuses on:
 ```
 
 
-## 🚀 How to Run
+## How to Run
 
 1. **Clone the repository:**
 
@@ -98,7 +98,7 @@ If you're using **Google Colab**, install Spark:
 4. **Open the notebooks** in `notebooks/` and follow the step-by-step guide.
 
 
-## 📊 Sample Insights
+## Sample Insights
 
 * Number of active companies by state
 * Most common economic activities (CNAEs)
@@ -106,14 +106,14 @@ If you're using **Google Colab**, install Spark:
 * Partner demographics (age, country of origin)
 
 
-## 🧠 Key Learnings
+## Key Learnings
 
 * Spark handles large volumes of data efficiently through **lazy execution** and **distributed processing**.
 * Partitioning is essential for working with very large datasets and optimizing performance.
 * Exporting data in **Parquet** format is ideal for scalable analytics pipelines.
 
 
-## 🏢 About Nowa Analytics
+## About Nowa Analytics
 
 **Nowa Analytics** is a boutique data consultancy focused on Big Data, Artificial Intelligence, and Data Architecture. We help organizations turn data into insights using modern, scalable tools and methodologies.
 
@@ -121,7 +121,7 @@ If you're using **Google Colab**, install Spark:
 🌐 [nowaanalytics.com](http://nowaanalytics.com) *(replace with actual site)*
 
 
-## 📬 Contact
+## Contact
 
 * 📧 [contact@nowaanalytics.com](mailto:contact@nowaanalytics.com)
 * 💼 LinkedIn: [Nowa Analytics](https://linkedin.com/company/nowaanalytics)
