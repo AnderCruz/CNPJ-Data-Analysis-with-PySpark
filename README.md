@@ -1,4 +1,4 @@
-# 🧾 CNPJ Data Analysis with PySpark
+# CNPJ Data Analysis with PySpark
 
 *A Big Data project using Brazilian company registry data*
 
@@ -6,9 +6,8 @@ This project demonstrates how to use **Apache Spark with Python** to process and
 
 📊 Developed by **Nowa Analytics**, a data consulting firm focused on scalable analytics and AI solutions.
 
----
 
-## 📌 Project Overview
+## Project Overview
 
 The original dataset contains more than **40 million CNPJ records**, covering Brazilian companies, their establishments, and partners. To make it manageable and memory-safe for this project, we extracted a **10% sample (\~4 million records)**.
 
@@ -19,7 +18,6 @@ The project focuses on:
 * Exploring and analyzing real-world company data
 * Learning about **Spark DataFrames** and **Big Data file formats**
 
----
 
 ## 🗃️ About the Dataset
 
@@ -33,7 +31,6 @@ The project focuses on:
 
 > 🔎 Note: The full dataset is partitioned by type and region. In this project, we simulate similar partitioning strategies using Spark.
 
----
 
 ## 🎯 Objectives
 
@@ -43,7 +40,7 @@ The project focuses on:
 * ✅ Work with **partitioned files** for scalable processing
 * ✅ Export data in formats commonly used in Big Data projects (e.g., Parquet)
 
----
+
 
 ## ⚙️ Technologies and Tools
 
@@ -54,7 +51,6 @@ The project focuses on:
 * Hadoop-compatible file formats: CSV, Parquet
 * Google Colab or local Spark setup
 
----
 
 ## 📁 Project Structure
 
@@ -72,7 +68,6 @@ The project focuses on:
 └── requirements.txt       # Python dependencies
 ```
 
----
 
 ## 🚀 How to Run
 
@@ -102,7 +97,6 @@ If you're using **Google Colab**, install Spark:
 
 4. **Open the notebooks** in `notebooks/` and follow the step-by-step guide.
 
----
 
 ## 📊 Sample Insights
 
@@ -111,7 +105,6 @@ If you're using **Google Colab**, install Spark:
 * Distribution of company sizes (MEI, LTDA, SA)
 * Partner demographics (age, country of origin)
 
----
 
 ## 🧠 Key Learnings
 
@@ -119,7 +112,6 @@ If you're using **Google Colab**, install Spark:
 * Partitioning is essential for working with very large datasets and optimizing performance.
 * Exporting data in **Parquet** format is ideal for scalable analytics pipelines.
 
----
 
 ## 🏢 About Nowa Analytics
 
@@ -128,13 +120,12 @@ If you're using **Google Colab**, install Spark:
 📍 Operating in São Paulo, Madrid, and London
 🌐 [nowaanalytics.com](http://nowaanalytics.com) *(replace with actual site)*
 
----
 
 ## 📬 Contact
 
 * 📧 [contact@nowaanalytics.com](mailto:contact@nowaanalytics.com)
 * 💼 LinkedIn: [Nowa Analytics](https://linkedin.com/company/nowaanalytics)
 
----
+
 
 Would you like me to include GitHub badges (e.g., Python version, Spark version), a sample image of visualizations, or license info?
